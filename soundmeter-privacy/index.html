@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sound Meter — Privacy Policy</title>
-<meta name="description" content="Privacy policy for the Sound Meter Android app. No ads, no data collection. Sound is measured on your device; the optional audio clip is off by default, stays on your phone and is never uploaded.">
+<meta name="description" content="Privacy policy for the Sound Meter Android app. No ads, no data collection, no internet permission. Sound is measured on your device; the optional audio clip and auto-clip are off by default, stay on your phone and are never uploaded. Sound Meter Plus is an optional purchase through Google Play.">
 <link rel="canonical" href="https://uzairalimurtaza.github.io/soundmeter-privacy/">
 <link rel="icon" href="https://uzairalimurtaza.github.io/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="https://uzairalimurtaza.github.io/apple-touch-icon.png">
@@ -29,12 +29,12 @@
 </header>
 <main class="doc">
 <h1>Privacy Policy — Sound Meter</h1>
-<p class="muted">Last updated: 23 November 2026</p>
+<p class="muted">Last updated: 2 December 2026</p>
 
 <p>This Privacy Policy explains how the <strong>Sound Meter</strong> Android app
 ("the app", "we") handles information. By using the app you agree to this policy.</p>
 
-<h2>1. The microphone &mdash; measuring, and the optional audio clip</h2>
+<h2>1. The microphone &mdash; measuring, the optional audio clip and auto-clip</h2>
 <p>Sound Meter uses your device microphone to measure the ambient <strong>sound level (loudness)</strong>
 in real time. This is processed <strong>on your device, in memory</strong>.</p>
 <p><strong>Optional audio clip (off by default).</strong> If you switch it on, the app records the sound
@@ -44,6 +44,17 @@ The app never uploads recordings, and they are left out of Android backup and ou
 phone. A clip leaves your phone only if you choose to share one yourself: in a saved session, tap Share, then
 &ldquo;Share clip&rdquo;, and pick an app in your phone's share sheet. The share sheet's temporary copy sits in the
 app's cache, which is cleared at your next share, and Android never backs up the cache.</p>
+<p><strong>Auto-clip (part of Sound Meter Plus, off by default).</strong> If you have Sound Meter Plus and switch
+auto-clip on (a consent screen comes first), the app saves a short sound clip, up to 30 seconds, each time the level
+reaches the limit you set: from about 2 seconds before that moment until the level has been at least 3 dB below your
+limit for 3 seconds. It works only while the app is open on screen and measuring, never in the background. Each clip
+is saved as an audio file <strong>on your phone only</strong>, in the app's private storage, with a small record of
+that loud moment (time, level, length). Auto-clips are left out of Android backup and out of transfers to a new
+phone, and the app never uploads them. You delete them in the noise diary (a loud moment, then Delete; or Manage
+clips, then Delete all auto-clips); deleting a saved session also deletes the auto-clips inside its time; turning
+auto-clip off keeps the clips you have until you delete them. A clip leaves your phone only if you share it
+yourself. Recording other people can be restricted by law where you live; using auto-clip is your
+responsibility.</p>
 
 <h2>1a. Camera &mdash; optional photo with the dB reading</h2>
 <p>Only if you open the camera feature does the app ask for camera access. A photo you take is stamped with
@@ -65,23 +76,50 @@ versions the button is not shown.</p>
 <p>Measurement history (levels, times, your notes and place names) is stored on your phone, and the app
 never uploads it. You can share a session as an image of its result card, a short text summary or a CSV
 file of its data, through your phone's share sheet, only when you tap Share. We never receive it. If Android backup is on, your sessions can be part of it (Section 1c).</p>
+<p><strong>Noise diary and PDF reports (the PDF report is part of Sound Meter Plus).</strong> The noise diary shows
+your saved sessions and auto-clip moments by day; it is worked out on your phone. A PDF report is made on your phone
+from the sessions and moments you pick and the text you type (a title and &ldquo;About this record&rdquo;). Its header
+also shows the app version, your phone's maker and model and its Android version. Reports, the report options
+(including the text you typed) and the loud-moment records stay on your phone, are left out of Android backup and out
+of transfers to a new phone, and the app never uploads them. A report leaves your phone only if you share it yourself
+(&ldquo;Share report&rdquo; or &ldquo;Share report with clips&rdquo;). The 10 newest reports are kept; making an 11th
+deletes the oldest, and you can delete any report in the diary.</p>
 
 <h2>1c. Android backup</h2>
-<p>The app itself never uploads anything. If you have Android backup turned on, Android's own backup to
-your Google account may include this app's data, such as your settings and saved sessions, so you get them
-back on a new phone. The same data can be copied when you move to a new phone with Android's transfer
-tool. Audio clips and photos are never part of this backup or transfer. You control backup in your
-phone's settings, and we cannot see your backup.</p>
+<p>The app itself never uploads anything (for versions 1.6.0 and 1.6.1, see Section 2a). If you have Android
+backup turned on, Android's own backup to your Google account may include this app's data, such as your settings
+(including whether you own Sound Meter Plus and your auto-clip settings) and saved sessions, so you get them back on a
+new phone. The same data can be copied when you move to a new phone with Android's transfer tool. Audio clips,
+auto-clips, photos, loud-moment records, PDF reports and the report options are never part of this backup or
+transfer. You control backup in your phone's settings, and we cannot see your backup.</p>
 
 <h2>2. We do not collect personal data</h2>
 <p>The app has no account, no sign-up, and no login. We do not ask for your name, email,
-phone number, contacts or location. The app does not read your photo gallery: it takes a photo only when you
+phone number, contacts or location, and buying Sound Meter Plus does not change that (Section 2a). The app does not read your photo gallery: it takes a photo only when you
 use its camera screen, and it adds a photo to your gallery only when you tap &ldquo;Save to gallery&rdquo;
 (Section 1a). Your settings (such as theme and calibration
 offset) and the last reading shown by the home-screen widget are stored on your phone, and the app never
 uploads them (for Android backup, see Section 1c).</p>
 <p><strong>Ratings.</strong> The app may ask Google Play to show its own rating window. If you rate the app
 there, Google Play receives your rating; the app never sees it.</p>
+
+<h2>2a. Sound Meter Plus &mdash; an optional purchase through Google Play</h2>
+<p>Sound Meter Plus (the noise diary's PDF report and auto-clip) is an optional one-time purchase. You buy it through
+<strong>Google Play</strong>, which handles the payment under Google Play's own terms and
+<a href="https://policies.google.com/privacy">Google's privacy policy</a>. We never receive your card details, your
+name or your email address. The app keeps only an &ldquo;owns Plus&rdquo; flag on your phone, with the dates Google
+Play last confirmed it, so Plus also works offline. Refunds go through Google Play.</p>
+<p><strong>How the app reaches Google Play.</strong> From version 1.6.2 the app has <strong>no internet
+permission</strong> and sends nothing over the network. To show the price and to complete, check or restore a
+purchase, it asks the Google Play Store app on your phone, and Google Play does the rest under Google's privacy
+policy. When the app starts (and at most once a day when you return to it), it asks Google Play in the same way
+whether your Google account owns Sound Meter Plus, so a purchase also works after a reinstall or on a new phone. The
+app gives Google Play nothing about your measurements, audio, photos, sessions or reports.</p>
+<p><strong>Versions 1.6.0 and 1.6.1.</strong> These two versions had the internet permission, and Google's billing
+library inside them sent Google its own technical diagnostics each time the app started, whether or not you bought
+Plus. We never received them, and the app gave the library nothing about your measurements, audio, photos, sessions
+or reports. Version 1.6.2 removed the internet permission and switched this off. If you still have 1.6.0 or 1.6.1,
+update the app in Google Play to stop it.</p>
 
 <h2>3. Advertising &mdash; none in this version</h2>
 <p>This version of Sound Meter shows <strong>no ads</strong>. It contains <strong>no advertising
@@ -94,13 +132,17 @@ EEA/UK) a consent request will be shown before any ads are served.</p>
 
 <h2>4. Permissions we request</h2>
 <ul>
-  <li><strong>Microphone (RECORD_AUDIO)</strong> &mdash; required to measure sound level; audio is stored only if you turn on the optional audio clip, and the app stores it only on your phone (Section 1).</li>
+  <li><strong>Microphone (RECORD_AUDIO)</strong> &mdash; required to measure sound level; audio is stored only if you turn on the optional audio clip or auto-clip, and the app stores it only on your phone (Section 1).</li>
   <li><strong>Camera (CAMERA)</strong> &mdash; requested only when you open the photo feature (Section 1a).</li>
   <li><strong>Vibration</strong> &mdash; for the optional noise alert.</li>
-  <li><strong>Internet / Network state</strong> &mdash; not used by this version; the app itself
-      makes no network requests. The privacy policy link and &ldquo;More from Ardesse&rdquo; in
-      Settings open in your browser or in Google Play, outside the app; the Google Play links tell
-      Google Play that you came from Sound Meter.</li>
+  <li><strong>Google Play billing (BILLING)</strong> &mdash; lets the app ask the Google Play Store app on your
+      phone to sell, check and restore Sound Meter Plus (Section 2a).</li>
+  <li><strong>Internet</strong> &mdash; none. From version 1.6.2 the app does not have the internet permission,
+      so it cannot send or fetch anything over the network (versions 1.6.0 and 1.6.1 had it; see Section 2a).
+      <strong>Network state</strong> is still listed: it only lets parts built into the app see whether the phone
+      is online, and it cannot send data. The privacy policy link and &ldquo;More from Ardesse&rdquo; in Settings
+      open in your browser or in Google Play, outside the app; the Google Play links tell Google Play that you came
+      from Sound Meter.</li>
 </ul>
 <p>You can revoke the microphone permission at any time in your device Settings. Without it,
 the app cannot measure sound.</p>
@@ -113,7 +155,10 @@ children. This version shows no advertising.</p>
 <p>Because we don't collect or store your data on any server, there is nothing for us to
 breach, sell, or retain. On your phone, settings stay until you change them, clear the app's data or
 uninstall the app. Saved sessions and their audio clips stay until you delete them (deleting a session
-deletes its clip), clear the app's data or uninstall the app. A photo stays in the app only while it is on
+deletes its clip), clear the app's data or uninstall the app. Auto-clips stay until you delete them (or the saved
+session they fall in), clear the app's data or uninstall the app. The 10 newest PDF reports stay until you delete
+them; making an 11th deletes the oldest. The &ldquo;owns Plus&rdquo; flag stays until Google Play no longer reports
+the purchase (for example after a refund), you clear the app's data or you uninstall the app. A photo stays in the app only while it is on
 the photo screen; a copy you saved to the gallery stays there until you delete it, even after you uninstall
 the app (Section 1a). An Android backup
 copy (Section 1c) is kept by Android in your Google account.</p>
